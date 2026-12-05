@@ -10,11 +10,11 @@
 <meta name="description" content="为什么要自己写主题？用 Hexo 搭个人站时，现成主题很多：Landscape、NexT、Butterfly……它们功能齐全，却也往往太重——开关、插件、侧栏、评论、动画一层叠一层。 我更想要的是： 像作品集一样干净的首页 文章列表一眼扫完 深浅色切换不闪屏 部署到 GitHub">
 <meta name="keywords" content="桌面端开发, Tauri, Rust, Go, Node.js, 本地优先, QuestNomen, Nexa, 独立开发">
 <meta name="author" content="oksite">
-<link rel="canonical" href="http://oksite.net/2026/07/28/hexo-folio-theme/">
+<link rel="canonical" href="https://oksite.github.io/2026/07/28/hexo-folio-theme/">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Folio：从零打造一套 Hexo 自定义主题 · oksite">
 <meta property="og:description" content="为什么要自己写主题？用 Hexo 搭个人站时，现成主题很多：Landscape、NexT、Butterfly……它们功能齐全，却也往往太重——开关、插件、侧栏、评论、动画一层叠一层。 我更想要的是： 像作品集一样干净的首页 文章列表一眼扫完 深浅色切换不闪屏 部署到 GitHub">
-<meta property="og:url" content="http://oksite.net/2026/07/28/hexo-folio-theme/">
+<meta property="og:url" content="https://oksite.github.io/2026/07/28/hexo-folio-theme/">
 <meta property="og:site_name" content="oksite">
 <meta property="og:locale" content="zh_CN">
 <meta name="twitter:card" content="summary">
@@ -26,7 +26,8 @@
 
 <meta name="generator" content="Hexo 8.1.2"></head>
 <body>
-  <header class="site-header">
+  
+<header class="site-header">
   <div class="shell nav-wrap">
     <a class="brand" href="/" aria-label="返回首页">
       <span class="brand-mark" aria-hidden="true">
@@ -83,7 +84,7 @@
 <li>深浅色切换不闪屏</li>
 <li>部署到 GitHub Pages 足够轻量</li>
 </ul>
-<p>所以我做了 <strong>Folio</strong>——当前 <a target="_blank" rel="noopener" href="https://oksite.github.io/">oksite</a> 正在使用的自定义主题。这篇文章会从「Hexo 主题是什么」讲起，再拆开 Folio 的实现，最后补上 GitHub Pages 的构建与发布流程。</p>
+<p>所以我做了 <strong>Folio</strong>——当前 <a href="https://oksite.github.io/">oksite</a> 正在使用的自定义主题。这篇文章会从「Hexo 主题是什么」讲起，再拆开 Folio 的实现，最后补上 GitHub Pages 的构建与发布流程。</p>
 <hr>
 <h2 id="Hexo-主题到底是什么？"><a href="#Hexo-主题到底是什么？" class="headerlink" title="Hexo 主题到底是什么？"></a>Hexo 主题到底是什么？</h2><p>Hexo 把<strong>内容</strong>和<strong>皮肤</strong>分开：</p>
 <table>
@@ -339,7 +340,7 @@
 <p>如果你也在搭个人站，不妨先问自己一句：首页打开的三秒内，访客应记住什么？<br>Folio 的答案是：<strong>人是谁、在做什么、最近写了什么</strong>——其余的，能省则省。</p>
 <hr>
 <h2 id="相关链接"><a href="#相关链接" class="headerlink" title="相关链接"></a>相关链接</h2><ul>
-<li>站点：<a target="_blank" rel="noopener" href="https://oksite.github.io/">oksite</a>  </li>
+<li>站点：<a href="https://oksite.github.io/">oksite</a>  </li>
 <li>GitHub：<a target="_blank" rel="noopener" href="https://github.com/oksite">github.com&#x2F;oksite</a>  </li>
 <li>上一篇产品向文章：<a href="/2026/07/27/note/">QuestNomen：极简、安全的本地优先 Markdown 桌面知识库</a>  </li>
 <li>Hexo 官方文档：<a target="_blank" rel="noopener" href="https://hexo.io/docs/">hexo.io&#x2F;docs</a>  </li>
@@ -352,13 +353,19 @@
   </footer>
 </article>
 </main>
-  <footer class="site-footer">
+  
+<footer class="site-footer">
   <div class="shell footer-inner">
     <p>保持专注，构建可靠的本地与系统软件。</p>
-    <p>© 2026 oksite</p>
+    <p class="footer-meta">
+      <span>© 2026 oksite</span>
+      
+        <span aria-hidden="true">·</span>
+        <span>Powered by <a href="https://hexo.io" target="_blank" rel="noreferrer">Hexo</a> &amp; <a href="https://github.com/oksite/Folio" target="_blank" rel="noreferrer">Folio</a></span>
+      
+    </p>
   </div>
 </footer>
-
 
   <script src="/js/site.js"></script>
 </body>

@@ -10,11 +10,11 @@
 <meta name="description" content="为什么 Socket 不应该散落在组件里？交易行情、资产变动、订单通知都要求页面在数据到达时立即更新。最直接的写法是在组件里 new WebSocket()，但应用一旦变大，很快会遇到这些问题： 多个组件重复建立连接； 重连、心跳、页面隐藏、网络切换逻辑散落各处； 组件卸载后监听">
 <meta name="keywords" content="桌面端开发, Tauri, Rust, Go, Node.js, 本地优先, QuestNomen, Nexa, 独立开发">
 <meta name="author" content="oksite">
-<link rel="canonical" href="http://oksite.net/2026/07/29/socket-zustand-realtime-architecture/">
+<link rel="canonical" href="https://oksite.github.io/2026/07/29/socket-zustand-realtime-architecture/">
 <meta property="og:type" content="article">
 <meta property="og:title" content="从 Context 到 Zustand：构建可复用的 WebSocket 实时数据层 · oksite">
 <meta property="og:description" content="为什么 Socket 不应该散落在组件里？交易行情、资产变动、订单通知都要求页面在数据到达时立即更新。最直接的写法是在组件里 new WebSocket()，但应用一旦变大，很快会遇到这些问题： 多个组件重复建立连接； 重连、心跳、页面隐藏、网络切换逻辑散落各处； 组件卸载后监听">
-<meta property="og:url" content="http://oksite.net/2026/07/29/socket-zustand-realtime-architecture/">
+<meta property="og:url" content="https://oksite.github.io/2026/07/29/socket-zustand-realtime-architecture/">
 <meta property="og:site_name" content="oksite">
 <meta property="og:locale" content="zh_CN">
 <meta name="twitter:card" content="summary">
@@ -26,7 +26,8 @@
 
 <meta name="generator" content="Hexo 8.1.2"></head>
 <body>
-  <header class="site-header">
+  
+<header class="site-header">
   <div class="shell nav-wrap">
     <a class="brand" href="/" aria-label="返回首页">
       <span class="brand-mark" aria-hidden="true">
@@ -279,13 +280,19 @@
   </footer>
 </article>
 </main>
-  <footer class="site-footer">
+  
+<footer class="site-footer">
   <div class="shell footer-inner">
     <p>保持专注，构建可靠的本地与系统软件。</p>
-    <p>© 2026 oksite</p>
+    <p class="footer-meta">
+      <span>© 2026 oksite</span>
+      
+        <span aria-hidden="true">·</span>
+        <span>Powered by <a href="https://hexo.io" target="_blank" rel="noreferrer">Hexo</a> &amp; <a href="https://github.com/oksite/Folio" target="_blank" rel="noreferrer">Folio</a></span>
+      
+    </p>
   </div>
 </footer>
-
 
   <script src="/js/site.js"></script>
 </body>

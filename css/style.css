@@ -1258,6 +1258,26 @@ button {
   font-size: 13px;
 }
 
+.footer-meta {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.footer-meta a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--line);
+  text-underline-offset: 3px;
+  transition: color 0.15s ease, text-decoration-color 0.15s ease;
+}
+
+.footer-meta a:hover {
+  color: var(--text);
+  text-decoration-color: var(--text);
+}
+
 /* Responsive */
 @media (max-width: 900px) {
   .hero {

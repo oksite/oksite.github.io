@@ -10,11 +10,11 @@
 <meta name="description" content="聚焦本地优先桌面端软件、研发效能工具与全栈基础设施，以下是我独立负责架构设计与工程落地的代表作品。">
 <meta name="keywords" content="桌面端开发, Tauri, Rust, Go, Node.js, 本地优先, QuestNomen, Nexa, 独立开发">
 <meta name="author" content="oksite">
-<link rel="canonical" href="http://oksite.net/projects/index.html">
+<link rel="canonical" href="https://oksite.github.io/projects/index.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="项目作品 · oksite">
 <meta property="og:description" content="聚焦本地优先桌面端软件、研发效能工具与全栈基础设施，以下是我独立负责架构设计与工程落地的代表作品。">
-<meta property="og:url" content="http://oksite.net/projects/index.html">
+<meta property="og:url" content="https://oksite.github.io/projects/index.html">
 <meta property="og:site_name" content="oksite">
 <meta property="og:locale" content="zh_CN">
 <meta name="twitter:card" content="summary">
@@ -26,7 +26,8 @@
 
 <meta name="generator" content="Hexo 8.1.2"></head>
 <body>
-  <header class="site-header">
+  
+<header class="site-header">
   <div class="shell nav-wrap">
     <a class="brand" href="/" aria-label="返回首页">
       <span class="brand-mark" aria-hidden="true">
@@ -84,7 +85,7 @@
           
             <p class="project-detail-heading">技术栈</p>
             <div class="stack-pills">
-              <span class="stack-pill">Tauri 2</span><span class="stack-pill">Rust</span><span class="stack-pill">Node.js Sidecar</span><span class="stack-pill">Next.js</span><span class="stack-pill">SQLite / Drizzle</span><span class="stack-pill">Figma Plugin</span>
+              <span class="stack-pill">TypeScript</span><span class="stack-pill">Rust</span><span class="stack-pill">SQLite</span><span class="stack-pill">GitHub Actions</span><span class="stack-pill">Tauri 2</span><span class="stack-pill">Node.js Sidecar</span><span class="stack-pill">Next.js</span><span class="stack-pill">SQLite / Drizzle</span><span class="stack-pill">Figma Plugin</span>
             </div>
           
         </div>
@@ -94,6 +95,10 @@
             <div>
               <p class="project-detail-heading">核心架构与工程亮点</p>
               <ul class="project-highlights">
+                
+                  <li>清晰的分层架构与本地持久化方案，保障离线可用与数据安全</li>
+                
+                  <li>完善的自动化测试与 GitHub Actions 跨平台发布流程</li>
                 
                   <li>Tauri 2 + 内嵌 Node.js Sidecar 编排：固定 15750 端口探活、macOS Dock 单图标守护、托盘常驻与 SIGTERM 优雅触发 SQLite WAL 刷盘</li>
                 
@@ -128,7 +133,7 @@
           
             <p class="project-detail-heading">技术栈</p>
             <div class="stack-pills">
-              <span class="stack-pill">Tauri 2</span><span class="stack-pill">Rust</span><span class="stack-pill">Next.js 15</span><span class="stack-pill">React 19</span><span class="stack-pill">BlockNote</span><span class="stack-pill">GitHub Actions</span>
+              <span class="stack-pill">Go</span><span class="stack-pill">CLI</span><span class="stack-pill">Tauri 2</span><span class="stack-pill">Rust</span><span class="stack-pill">Next.js 15</span><span class="stack-pill">React 19</span><span class="stack-pill">BlockNote</span><span class="stack-pill">GitHub Actions</span>
             </div>
           
         </div>
@@ -138,6 +143,10 @@
             <div>
               <p class="project-detail-heading">核心架构与工程亮点</p>
               <ul class="project-highlights">
+                
+                  <li>声明式配置与友好交互提示，降低团队上手成本</li>
+                
+                  <li>单二进制分发，支持 macOS、Linux 与 Windows</li>
                 
                   <li>双重数据高可用体系：Rust 原子落盘写入（.tmp → sync → rename）防断电损坏、单文档 30 版本本地快照回退与系统回收站软删除</li>
                 
@@ -235,6 +244,8 @@
           
             <div class="project-links">
               
+                <a class="project-link" href="https://github.com/oksite/Folio" target="_blank" rel="noreferrer">GitHub 仓库 <span>↗</span></a>
+              
                 <a class="project-link" href="/2026/07/28/hexo-folio-theme/">设计拆解 <span>→</span></a>
               
             </div>
@@ -245,13 +256,19 @@
   </div>
 </section>
 </main>
-  <footer class="site-footer">
+  
+<footer class="site-footer">
   <div class="shell footer-inner">
     <p>保持专注，构建可靠的本地与系统软件。</p>
-    <p>© 2026 oksite</p>
+    <p class="footer-meta">
+      <span>© 2026 oksite</span>
+      
+        <span aria-hidden="true">·</span>
+        <span>Powered by <a href="https://hexo.io" target="_blank" rel="noreferrer">Hexo</a> &amp; <a href="https://github.com/oksite/Folio" target="_blank" rel="noreferrer">Folio</a></span>
+      
+    </p>
   </div>
 </footer>
-
 
   <script src="/js/site.js"></script>
 </body>
