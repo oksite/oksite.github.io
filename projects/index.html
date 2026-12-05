@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fafafc" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0d12" media="(prefers-color-scheme: dark)">
+
+<title>项目作品 · oksite</title>
+<meta name="description" content="聚焦本地优先桌面端软件、研发效能工具与全栈基础设施，以下是我独立负责架构设计与工程落地的代表作品。">
+<meta name="keywords" content="桌面端开发, Tauri, Rust, Go, Node.js, 本地优先, QuestNomen, Nexa, 独立开发">
+<meta name="author" content="oksite">
+<link rel="canonical" href="http://oksite.net/projects/index.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="项目作品 · oksite">
+<meta property="og:description" content="聚焦本地优先桌面端软件、研发效能工具与全栈基础设施，以下是我独立负责架构设计与工程落地的代表作品。">
+<meta property="og:url" content="http://oksite.net/projects/index.html">
+<meta property="og:site_name" content="oksite">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="项目作品 · oksite">
+<meta name="twitter:description" content="聚焦本地优先桌面端软件、研发效能工具与全栈基础设施，以下是我独立负责架构设计与工程落地的代表作品。">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="stylesheet" href="/css/style.css">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('theme')||''}catch(e){}</script>
+
+<meta name="generator" content="Hexo 8.1.2"></head>
+<body>
+  <header class="site-header">
+  <div class="shell nav-wrap">
+    <a class="brand" href="/" aria-label="返回首页">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="28" height="28" focusable="false">
+          <path d="M25.5 18.2A9.8 9.8 0 1 1 13.8 6.5" class="brand-ring"/>
+          <circle cx="16" cy="16" r="3.6" class="brand-core"/>
+          <circle cx="24.2" cy="7.8" r="2.7" class="brand-node"/>
+        </svg>
+      </span>
+      <span class="brand-name">oksite</span>
+    </a>
+    <nav class="nav" id="site-nav" aria-label="主导航">
+      
+        <a href="/" class="">首页</a>
+      
+        <a href="/projects/" class="is-active">项目</a>
+      
+        <a href="/archives/" class="">文章</a>
+      
+        <a href="/about/" class="">关于</a>
+      
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button theme-toggle" type="button" aria-label="切换深浅色主题" title="切换深浅色主题">
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+      <button class="icon-button menu-toggle" type="button" aria-label="打开导航" aria-controls="site-nav" aria-expanded="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+  <main id="content">
+
+<section class="projects-page shell">
+  <header class="projects-page-header">
+    <p class="eyebrow">PROJECTS</p>
+    <h1>项目作品</h1>
+    <p>聚焦本地优先桌面端软件、研发效能工具与全栈基础设施，以下是我独立负责架构设计与工程落地的代表作品。</p>
+  </header>
+
+  <div class="project-detail-list">
+    
+      <article class="project-detail-card" id="nexa-desktop">
+        <div class="project-detail-left">
+          <div class="project-meta-top">
+            <span class="project-category">桌面端工作台 · Design-to-Code</span>
+            <span class="project-status">独立负责 · 持续迭代</span>
+          </div>
+          <h2>Nexa Desktop Studio</h2>
+          <p class="project-summary">基于 Tauri 2.0 + 内嵌 Node.js Standalone Sidecar + SQLite 构建的本地单节点 Figma 设计稿转代码与 AI 工单桌面工作台。</p>
+
+          
+            <p class="project-detail-heading">技术栈</p>
+            <div class="stack-pills">
+              <span class="stack-pill">Tauri 2</span><span class="stack-pill">Rust</span><span class="stack-pill">Node.js Sidecar</span><span class="stack-pill">Next.js</span><span class="stack-pill">SQLite / Drizzle</span><span class="stack-pill">Figma Plugin</span>
+            </div>
+          
+        </div>
+
+        <div class="project-detail-right">
+          
+            <div>
+              <p class="project-detail-heading">核心架构与工程亮点</p>
+              <ul class="project-highlights">
+                
+                  <li>Tauri 2 + 内嵌 Node.js Sidecar 编排：固定 15750 端口探活、macOS Dock 单图标守护、托盘常驻与 SIGTERM 优雅触发 SQLite WAL 刷盘</li>
+                
+                  <li>内置 Figma 桌面插件（Nexa Studio Sync）免密直连本机引擎，一键提取节点 AST、内联切图与 Variables 设计变量</li>
+                
+                  <li>L1/L2/L3 三级组件拓扑归并、Sucrase + Tailwind 1:1 多视口实时沙盒预览，以及本机前端工程源码一键直写闭环</li>
+                
+              </ul>
+            </div>
+          
+
+          
+          
+            <div class="project-links">
+              
+                <a class="project-link" href="https://github.com/oksite/Nexa-Agent-Studio" target="_blank" rel="noreferrer">GitHub 仓库 <span>↗</span></a>
+              
+            </div>
+          
+        </div>
+      </article>
+    
+      <article class="project-detail-card" id="questnomen">
+        <div class="project-detail-left">
+          <div class="project-meta-top">
+            <span class="project-category">本地优先 Markdown 桌面知识库</span>
+            <span class="project-status">开源发布 · 持续演进</span>
+          </div>
+          <h2>QuestNomen</h2>
+          <p class="project-summary">极简、安全、沉浸的本地优先（Local-First）跨平台 Markdown 桌面知识库（原名 NOTEYOU）。无账号、无云端捆绑，纯 .md 文件本地落盘。</p>
+
+          
+            <p class="project-detail-heading">技术栈</p>
+            <div class="stack-pills">
+              <span class="stack-pill">Tauri 2</span><span class="stack-pill">Rust</span><span class="stack-pill">Next.js 15</span><span class="stack-pill">React 19</span><span class="stack-pill">BlockNote</span><span class="stack-pill">GitHub Actions</span>
+            </div>
+          
+        </div>
+
+        <div class="project-detail-right">
+          
+            <div>
+              <p class="project-detail-heading">核心架构与工程亮点</p>
+              <ul class="project-highlights">
+                
+                  <li>双重数据高可用体系：Rust 原子落盘写入（.tmp → sync → rename）防断电损坏、单文档 30 版本本地快照回退与系统回收站软删除</li>
+                
+                  <li>基于 BlockNote / ProseMirror 深度定制块级富文本与标准 Markdown 双向无损编辑，支持正文标题智能命名与多级内存缓存</li>
+                
+                  <li>Rust 严格路径白名单防穿越、全局 ⌘F 分类极速检索、42+ 前后端单测覆盖与 GitHub Actions 跨平台自动构建</li>
+                
+              </ul>
+            </div>
+          
+
+          
+          
+            <div class="project-links">
+              
+                <a class="project-link" href="https://github.com/oksite/QuestNomen" target="_blank" rel="noreferrer">GitHub 仓库 <span>↗</span></a>
+              
+                <a class="project-link" href="/2026/07/27/note/">产品介绍 <span>→</span></a>
+              
+            </div>
+          
+        </div>
+      </article>
+    
+      <article class="project-detail-card" id="nexa-portal">
+        <div class="project-detail-left">
+          <div class="project-meta-top">
+            <span class="project-category">全栈门户 · 分发与授权基建</span>
+            <span class="project-status">独立负责 · 生产运行</span>
+          </div>
+          <h2>Nexa 官网与商业化分发门户</h2>
+          <p class="project-summary">面向 Nexa Desktop 的官方营销、跨平台安装包智能分发、设备席位与 License 密钥控制门户，同时承载文档与社区工单反馈。</p>
+
+          
+            <p class="project-detail-heading">技术栈</p>
+            <div class="stack-pills">
+              <span class="stack-pill">Next.js 16</span><span class="stack-pill">TypeScript</span><span class="stack-pill">Tailwind v4</span><span class="stack-pill">Drizzle ORM</span><span class="stack-pill">SQLite</span><span class="stack-pill">Docker</span>
+            </div>
+          
+        </div>
+
+        <div class="project-detail-right">
+          
+            <div>
+              <p class="project-detail-heading">核心架构与工程亮点</p>
+              <ul class="project-highlights">
+                
+                  <li>基于 Next.js 16 + React 19 + Tailwind CSS v4 构建，支持 OS 架构智能嗅探下载、版本日志与帮助文档体系</li>
+                
+                  <li>实现 License 密钥管理、物理设备席位绑定/解绑与管理控制中心，基于 SQLite + Drizzle ORM 实现轻量可靠持久化</li>
+                
+                  <li>完整 Docker 与自动化部署脚本封装，支撑独立桌面软件从研发、发布到商业授权的完整闭环</li>
+                
+              </ul>
+            </div>
+          
+
+          
+          
+        </div>
+      </article>
+    
+      <article class="project-detail-card" id="folio-theme">
+        <div class="project-detail-left">
+          <div class="project-meta-top">
+            <span class="project-category">Hexo 极简作品集主题</span>
+            <span class="project-status">自研开源主题</span>
+          </div>
+          <h2>Folio</h2>
+          <p class="project-summary">当前个人博客使用的零构建依赖自定义主题，以工程作品集视角组织首页名片、项目架构与长文阅读体验。</p>
+
+          
+            <p class="project-detail-heading">技术栈</p>
+            <div class="stack-pills">
+              <span class="stack-pill">Hexo</span><span class="stack-pill">EJS</span><span class="stack-pill">CSS Tokens</span><span class="stack-pill">Vanilla JS</span><span class="stack-pill">GitHub Pages</span>
+            </div>
+          
+        </div>
+
+        <div class="project-detail-right">
+          
+            <div>
+              <p class="project-detail-heading">核心架构与工程亮点</p>
+              <ul class="project-highlights">
+                
+                  <li>纯 EJS 模板 + 单文件语义 CSS Token 架构，完整支持系统深浅色自动跟随与无闪屏手动切换</li>
+                
+                  <li>配置驱动的首页工程概览卡、精选项目卡片与独立 /projects/ 作品集页面，极简轻量、部署友好</li>
+                
+              </ul>
+            </div>
+          
+
+          
+          
+            <div class="project-links">
+              
+                <a class="project-link" href="/2026/07/28/hexo-folio-theme/">设计拆解 <span>→</span></a>
+              
+            </div>
+          
+        </div>
+      </article>
+    
+  </div>
+</section>
+</main>
+  <footer class="site-footer">
+  <div class="shell footer-inner">
+    <p>保持专注，构建可靠的本地与系统软件。</p>
+    <p>© 2026 oksite</p>
+  </div>
+</footer>
+
+
+  <script src="/js/site.js"></script>
+</body>
+</html>
